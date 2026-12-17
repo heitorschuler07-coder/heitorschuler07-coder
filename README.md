@@ -1,85 +1,86 @@
 # Hi 👋, I'm Heitor Schuler
 
-🚀 **Junior Software Engineer | JavaScript & Python**  
+### 💻 Backend Developer | JavaScript & Python
+
 🇧🇷 Brazil
 
-I build **scalable products**, **SaaS platforms**, and **high-performance web systems**.  
-I’m deeply focused on **architecture, performance, clean code, and business-driven solutions**.
+I'm a software development enthusiast focused on **Backend Development**, building REST APIs, database-driven applications, and practical web solutions.
 
-I also create content and share knowledge on **software development, SaaS, and tech entrepreneurship**.
+Currently improving my skills in backend architecture, programming logic, database management, and clean code.
 
----
-
-
-## 🌐 Where to find me
-
-<p align="left">
-
-  <a href="https://github.com/heitorschuler07-coder">
-    <img src="https://img.shields.io/badge/GitHub-Heitor%20Schuler-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-  <a href="https://instagram.com/heitorschuler_">
-    <img src="https://img.shields.io/badge/Instagram-heitorschuler_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/heitor-schuler/">
-    <img src="https://img.shields.io/badge/LinkedIn-Heitor%20Schuler-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-</p>
+My goal is to develop reliable applications, understand how systems work behind the scenes, and continuously grow as a software developer.
 
 ---
 
-## 🧠 What I do
+## 🌐 Connect with me
 
--   🏗️ JavaScript
--   ☕ Java
--   🍃 Spring Boot
--   ⚡ Python
--   🧩 SQL
-
----
-
-
-### Backend
-
-<table>
-  <tr>
-    <td align="center">⚙️<br><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/></td>
-    <td align="center">🔷<br><img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/></td>
-    <td align="center">☕<br><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/></td>
-    <td align="center">🍃<br><img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/></td>
-    <td align="center">🐍<br><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/></td>
-    <td align="center">🐬<br><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/></td>
-    <td align="center">🐘<br><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/></td>
-  </tr>
-</table>
----
-
+\<p align="left">
+&#x20; \<a href="[https://github.com/heitorschuler07-coder](https://github.com/heitorschuler07-coder)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/heitor-schuler/](https://www.linkedin.com/in/heitor-schuler/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/heitorschuler\_](https://instagram.com/heitorschuler_)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## 🚀 Philosophy
+## 🛠️ Tech Stack
 
-> _"Code is not just about solving problems.  
-> It's about building solutions that scale, last, and generate real value."_
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,nodejs,python,java,spring,express](https://skillicons.dev/icons?i=javascript,nodejs,python,java,spring,express)" />
+\</p>
+
+### Databases
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgresql,sqlite](https://skillicons.dev/icons?i=mysql,postgresql,sqlite)" />
+\</p>
+
+### Frontend Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
+
+### Tools & Workflow
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" /> \</p>
 
 ---
 
-⭐ If you like my work, consider starring a repository  
-🤝 Always open to collaborations, partnerships, and cool ideas
-<!--
-**heitorschuler07-coder/heitorschuler07-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📚 Currently Focusing On
 
-Here are some ideas to get you started:
+- Backend development with JavaScript and Python.
+- Building and consuming REST APIs.
+- Database modeling and SQL.
+- CRUD operations and business logic.
+- Software architecture fundamentals.
+- Git, GitHub and collaborative development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Featured Projects
+
+Here are some of the projects I'm building to improve my development skills:
+
+- **BarberFlow** — Barber shop management system with customer registration, appointments and database integration.
+- **MoneyTrack** — Personal finance management application.
+- **TaskFlow** — Task management system with CRUD operations.
+- **StockControl** — Inventory management system with product and stock tracking.
+
+---
+
+## 💡 My Philosophy
+
+> "Great software isn't just about writing code. It's about understanding problems and building solutions that work."
+
+---
+
+⭐ Feel free to explore my repositories and follow my journey as a developer.
+
+🤝 Open to learning, collaboration and new opportunities.
+
